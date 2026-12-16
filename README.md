@@ -63,6 +63,12 @@ Mousebomb的个人官网。站内那批手绘线稿插画由本平台出图。
 
 ![画风辞典 · 精选集](docs/images/case-artstyles.jpg)
 
+### 音乐视频《人类退场马戏团》
+
+这个视频里的视觉素材采用MBAI生成。
+
+<iframe style="aspect-ratio: 16/9 " src="//player.bilibili.com/player.html?isOutside=true&aid=117794360266392&bvid=BV1n3m2zMEZX&cid=44494621143&p=1&autoplay=false" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
 ## 界面
 
 **总览** —— 左边选能力变体，表单按 `manifest.yaml` 的 `inputs` 自动生成（这里是 Z-Image Turbo 的
