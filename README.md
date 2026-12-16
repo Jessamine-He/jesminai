@@ -67,7 +67,9 @@ Mousebomb的个人官网。站内那批手绘线稿插画由本平台出图。
 
 这个视频里的视觉素材采用MBAI生成。
 
-<iframe style="aspect-ratio: 16/9 " src="//player.bilibili.com/player.html?isOutside=true&aid=117794360266392&bvid=BV1n3m2zMEZX&cid=44494621143&p=1&autoplay=false" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+[![音乐视频《人类退场马戏团》](docs/images/case-mv-cover.jpg)](https://www.bilibili.com/video/BV1n3m2zMEZX)
+
+▶ [在 B 站观看（约 3 分半）](https://www.bilibili.com/video/BV1n3m2zMEZX)
 
 ## 界面
 
